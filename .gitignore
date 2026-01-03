@@ -39,3 +39,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# server database
+/server/shifts.json
+/server/node_modules
